@@ -166,6 +166,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [Domain Name Brainstormer](./domain-name-brainstormer/) - Generates creative domain name ideas and checks availability across multiple TLDs including .com, .io, .dev, and .ai extensions.
 - [Internal Comms](./internal-comms/) - Helps write internal communications including 3P updates, company newsletters, FAQs, status reports, and project updates using company-specific formats.
 - [Lead Research Assistant](./lead-research-assistant/) - Identifies and qualifies high-quality leads by analyzing your product, searching for target companies, and providing actionable outreach strategies.
+- [LoadCraft 3D](https://github.com/Sherlocksuper/loadcraft-3d-skill) - Zero-dependency 3D container loading, two-stage palletization (EUR1/US-FBA/ISO/JIS), and mixed-container ocean freight optimizer that solves Excel/CSV packing lists locally and returns clickable 3D plan links. *By [@Sherlocksuper](https://github.com/Sherlocksuper)*
 
 ### Communication & Writing
 
